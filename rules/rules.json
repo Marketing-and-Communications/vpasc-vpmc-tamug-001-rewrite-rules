@@ -1,4 +1,5 @@
 [
+"^/WoW/.* https://marine.tamu.edu/academics/maritime-business/index.html [R=301,L,NC]",
 "^/campusrec/index.html https://galveston.tamu.edu/campusrec/index.html [R=301,L,NC]",
 "^/campusrec/Aquatics.html https://galveston.tamu.edu/campusrec/aquatics.html [R=301,L,NC]",
 "^/campusrec/Club-Sports.html https://galveston.tamu.edu/campusrec/club-sports.html [R=301,L,NC]",
